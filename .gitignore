@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.local
+.next/
+dist/
+build/
+chromedriver.exe
+chromedriver-win64/
+chromedriver_win32/
+*.log
+.DS_Store
